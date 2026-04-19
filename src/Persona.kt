@@ -4,8 +4,7 @@ class Persona {
     constructor(nombre: String, edad:Int)  {
         this.nombre=nombre
         this.edad=edad
-    }
-    fun mostrarInfo(){
+    }    fun mostrarInfo(){
         println("su nombre es $nombre y su edad es $edad" )
     }
 }
